@@ -8,19 +8,24 @@ V tomto repozitáři jsou jen hotové verze programu ke stažení, zdrojový kó
 ## Stažení
 
 Nejnovější verze: [Releases](https://github.com/dizzzy123/EETFree20-releases/releases/latest),
-soubor `PokladnaEET-<verze>.zip`. Soubory `latest.json` a `latest.json.sig` slouží
-automatickým aktualizacím, stahovat je nemusíte.
+soubor `PokladnaEET-<verze>-instalator.exe`. Ostatní soubory slouží automatickým aktualizacím
+a ruční instalaci, stahovat je nemusíte.
 
 ## Instalace
 
-1. Vytvořte novou složku, do které můžete zapisovat, například `C:\PokladnaEET`
-   (ne `Program Files`).
-2. Rozbalte do ní celý obsah zipu.
-3. Spusťte `PokladnaEET.exe`. Javu instalovat nemusíte, je součástí programu.
-4. Další postup, hlavně nastavení certifikátu, je v souboru `NAVOD.txt`.
+1. Spusťte stažený instalátor. Práva správce nepotřebuje a Javu instalovat nemusíte, je součástí programu.
+2. Zvolte složku, nebo nechte navrženou. Pokladna do ní ukládá i nastavení, proto to nesmí být `Program Files`.
+3. Další postup, hlavně nastavení certifikátu, je v návodu: nabídka Start › Pokladna EET 2.0 › Návod.
+
+Už pokladnu používáte? Instalátor nepotřebujete, novou verzi nainstalujete přímo v ní (viz Aktualizace).
+
+**Bez instalátoru:** rozbalte celý obsah `PokladnaEET-<verze>.zip` do nové složky, do které můžete zapisovat,
+například `C:\PokladnaEET`, a spusťte `PokladnaEET.exe`. Postup je v souboru `NAVOD.txt`.
 
 Program není podepsaný certifikátem vydavatele, proto může Windows při prvním spuštění
 zobrazit varování SmartScreen.
+
+Odinstalace odstraní jen program, databáze s účtenkami, nastavení a certifikáty zůstanou na disku.
 
 ## Aktualizace
 
