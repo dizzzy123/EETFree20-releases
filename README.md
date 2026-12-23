@@ -22,8 +22,9 @@ Už pokladnu používáte? Instalátor nepotřebujete, novou verzi nainstalujete
 **Bez instalátoru:** rozbalte celý obsah `PokladnaEET-<verze>.zip` do nové složky, do které můžete zapisovat,
 například `C:\PokladnaEET`, a spusťte `PokladnaEET.exe`. Postup je v souboru `NAVOD.txt`.
 
-Program není podepsaný certifikátem vydavatele, proto může Windows při prvním spuštění
-zobrazit varování SmartScreen.
+Program není podepsaný certifikátem vydavatele, proto Windows při spuštění instalátoru zobrazí varování
+„Systém Windows ochránil váš počítač“. Pokud jste instalátor stáhli z této stránky, klikněte na
+**Další informace** a potom na **Přesto spustit**.
 
 Odinstalace odstraní jen program, databáze s účtenkami, nastavení a certifikáty zůstanou na disku.
 
